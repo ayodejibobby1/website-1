@@ -18,3 +18,36 @@
 footer .wrap { flex-wrap: wrap; }
 footer a { margin-right: 1rem; }
 :focus-visible { outline: 3px solid #09bccc; outline-offset: 3px; }
+
+/* Keep the additional navigation link within the existing header. */
+@media (min-width: 861px) and (max-width: 1100px) {
+  .bar nav { gap: 1.4vw; }
+}
+@media (max-width: 860px) {
+  header.open .mm { max-height: calc(100dvh - 76px); overflow-y: auto; }
+}
+.company, .purpose .wrap { overflow-wrap: anywhere; }
+.company p, .purpose p { max-width: 68ch; margin-bottom: 1.2rem; }
+.company h1, .company h2 { max-width: 24ch; }
+.purpose h2:not(:first-child) { margin-top: 2.5rem; }
+.audiences article { display: flex; flex-direction: column; }
+.audiences p { margin: .6rem 0 1rem; }
+.audiences .more { margin-top: auto; }
+.more {
+  display: inline-block;
+  color: var(--amber);
+  padding: .65rem 0;
+  font-weight: 700;
+  text-underline-offset: .25rem;
+}
+#blueprint h3 { margin-top: 2rem; }
+#portfolio, #demo, #founder { scroll-margin-top: 6rem; }
+#services .bento > :last-child { grid-column: 1 / -1; }
+#services .bento > :last-child .be { align-self: flex-start; }
+@media (max-width: 380px) {
+  .hero h1 { font-size: 9vw; }
+  .switch button { padding-inline: .85rem; }
+}
+/* Allow both grid items to shrink when rotating a small screen. */
+.hero .wrap > * { min-width: 0; }
+.hero h1 { overflow-wrap: anywhere; }
