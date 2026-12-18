@@ -1,0 +1,20 @@
+.bento .be a {
+  display: block;
+  color: var(--amber);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  font-weight: 700;
+}
+.sxt span[id] { display: block; scroll-margin-top: 7rem; }
+.guide { max-width: 48rem; overflow-wrap: anywhere; }
+.guide h2 { margin: 2rem 0 1rem; }
+.guide li { margin: .75rem 0; }
+.guide ol { padding-left: 1.4rem; }
+.guide .sxq { margin-top: 1.4rem; }
+.guide article + article { border-top: 1px solid #ffffff38; margin-top: 3rem; }
+.guide article { scroll-margin-top: 7rem; }
+.guide h2:first-child { padding-top: 1rem; }
+.checks input { flex-shrink: 0; }
+footer .wrap { flex-wrap: wrap; }
+footer a { margin-right: 1rem; }
+:focus-visible { outline: 3px solid #09bccc; outline-offset: 3px; }
