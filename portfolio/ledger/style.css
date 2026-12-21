@@ -1,0 +1,67 @@
+*{box-sizing:border-box}
+:root{--ink:#123d32;--lime:#deed91;--paper:#faf8ef;--rust:#a03d1c}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Arial,sans-serif}
+main,header,footer{width:min(89%,1200px);margin:auto}
+header,footer,nav,.brand,.btn{display:flex;align-items:center;gap:26px}
+header,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid #123d3230}
+footer{border-top:1px solid #123d3230;margin-top:70px;font-size:14px}
+a{color:inherit;text-underline-offset:4px}
+nav a,.brand,.btn{text-decoration:none;font-weight:bold}
+nav{font-size:14px}
+.brand{font: bold 28px Georgia;letter-spacing:-1.3px;gap:11px}
+.brand:before{content:'';width:32px;height:29px;transform:skew(-16deg);background:repeating-linear-gradient(90deg,currentColor 0 8px,transparent 8px 12px);clip-path:polygon(0 40%,37% 40%,37% 20%,74% 20%,74% 0,100% 0,100% 100%,0 100%)}
+.btn{display:inline-flex;justify-content:center;background:var(--ink);color:white;border:0;padding:16px 25px;border-radius:40px;font:bold 16px Arial;cursor:pointer}
+.btn:after{content:'↗';font-size:20px}
+nav .btn{padding:10px 19px;font-size:14px}
+.btn:hover{background:var(--rust)}
+a:hover{text-decoration:underline}
+section{padding:64px 0;border-bottom:1px solid #123d3230}
+.hero,.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}
+.hero{padding:48px 0 66px}
+h1,h2,h3{font:normal clamp(48px,6.2vw,86px)/1.01 Georgia,serif;letter-spacing:-.055em;margin:22px 0}
+h2{font-size:clamp(38px,4vw,57px)}
+h3{font-size:30px}
+em{color:var(--rust)}
+small,.tag{font:bold 12px/1.5 Arial;letter-spacing:1.6px;text-transform:uppercase}
+.tag{display:flex;align-items:center;gap:12px;color:var(--rust)}
+.tag:before{content:'';width:34px;height:2px;background:currentColor}
+p{max-width:63ch}
+.hero p{font-size:clamp(17px,1.5vw,21px);max-width:40ch;margin:24px 0 30px}
+.note{display:block;font-size:14px;margin:14px 0 0}
+.photo{position:relative}
+img{width:100%;display:block;border-radius:18px}
+.book{position:absolute;left:-5%;bottom:3%;background:var(--lime);padding:5% 4%;width:34%;aspect-ratio:.76;transform:rotate(-9deg);box-shadow:1px 3px #fff,2px 5px #234,4px 14px 28px #25170677;font:clamp(18px,2.35vw,32px)/1 Georgia;letter-spacing:-.05em;border-left:5px solid #0001;overflow:hidden}
+.book b{display:block;font:bold .33em Arial;letter-spacing:.04em;margin-bottom:13%}
+.book:after,.rings{content:'';position:absolute;bottom:-36%;left:5%;width:110%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 5%,currentColor 5% 7%)}
+.grid,.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid>div{border-top:1px solid;padding-top:22px}
+.grid{margin-top:36px}
+form,.panel{padding:clamp(22px,4vw,52px);background:#e8eddd;border-radius:20px}
+label,input{display:block;width:100%;font-size:16px}
+label{font-weight:bold;margin-bottom:18px}
+input{padding:14px;border:1px solid #65796f;border-radius:7px;margin-top:6px}
+input[type=checkbox]{width:20px;height:20px;flex:none;margin:2px 0}
+.check{display:flex;gap:10px;font-size:15px;font-weight:400}
+form .btn{width:100%}
+[role=alert]{color:#952a0c}
+details{padding:20px 0;border-bottom:1px solid #123d3244}
+summary{cursor:pointer;font-weight:bold}
+.flow{grid-template-columns:repeat(5,1fr);gap:6px;margin-top:30px}
+.flow div{background:var(--ink);color:white;padding:20px;border-radius:9px}
+.flow div:last-child{background:var(--lime);color:var(--ink)}
+.flow strong{display:block;margin-bottom:12px}
+@media(max-width:850px){
+.hero,.split,.grid,.flow{grid-template-columns:1fr;gap:28px}
+main,header,footer{max-width:620px}
+header,footer{flex-wrap:wrap;gap:14px;padding:16px 0}
+nav{width:100%;justify-content:space-between;gap:5px;font-size:13px}
+nav .btn{padding:8px 13px;font-size:13px;gap:6px}
+.hero,section{padding:36px 0}
+h1{font-size:clamp(41px,12vw,72px)}
+.book{font-size:min(5.5vw,39px);left:1%}
+.hero p{margin:18px 0}
+.flow strong{margin:0}
+}
+[hidden]{display:none}
+.book:after{bottom:-51%}
+.btn:after{content:'';width:15px;height:15px;background:currentColor;clip-path:polygon(0 44%,75% 44%,40% 9%,50% 0,100% 50%,50% 100%,40% 91%,75% 56%,0 56%)}
