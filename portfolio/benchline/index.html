@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'">
+<title>Laptop &amp; computer repair in Bristol | Benchline</title>
+<meta name="description" content="Independent laptop and desktop repairs in Bristol. Compare screen, battery and SSD repair options and plan a workshop visit in Redland.">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Benchline","areaServed":"Bristol","openingHours":"Mo-Fr 09:00-17:00","description":"Laptop and desktop computer repair by appointment in Redland, Bristol."}
+</script>
+<link rel="stylesheet" href="workshop.css">
+<script src="repair.js" defer></script></head>
+<body><header><a class="brand" href="index.html">Benchline</a><nav><a href="#repairs">Repairs</a><a href="#visit">Workshop</a><a href="audit.html">SEO audit</a></nav><a class="btn" href="#book">Book a repair</a></header>
+<main>
+<section class="hero"><div>
+<small>Independent repair lab / Redland</small>
+<h1>Laptop &amp; PC<br>repair in <em>Bristol.</em></h1>
+<p>From a cracked screen to a desktop that won’t start, get a clear diagnosis and a price before we fit a single part.</p>
+<div class="actions"><a class="btn" href="#repairs">Get an estimate</a><a href="#book">Book a visit</a></div>
+</div><figure><picture><source media="(min-width:851px)" srcset="bench.webp"><img src="bench.webp" width="1536" height="1024" srcset="small.webp 720w, bench.webp 1536w" sizes="(max-width: 850px) 94vw, 48vw" alt="Technician inspecting an open laptop at the Bristol repair bench" fetchpriority="high">
+</picture><figcaption>01 &nbsp; / &nbsp; On the bench</figcaption></figure></section>
+<div class="process"><div><b>01</b> Diagnose the fault</div><div><b>02</b> Approve the quote</div><div><b>03</b> Repair &amp; test</div></div>
+<section id="repairs"><small>Price estimator</small><h2>What needs fixing?</h2>
+<div class="pair"><div class="choices" aria-label="Repair options">
+<button aria-pressed="true" id="screen">Laptop screen replacement</button>
+<button aria-pressed="false" id="battery">Laptop battery replacement</button>
+<button aria-pressed="false" id="ssd">SSD upgrade</button>
+<button aria-pressed="false" id="power">Laptop or desktop won’t start</button></div>
+<div class="panel" aria-live="polite">
+<div><strong>From £95</strong><p>Cracked glass or lines on the display? We test the panel and cable, match the exact screen and check brightness after fitting.</p></div>
+<div hidden><strong>From £65</strong><p>We check charging and battery health before replacing the pack. If the case is bulging, stop using and charging the laptop and seek safe handling advice before transport.</p></div>
+<div hidden><strong>From £85</strong><p>For slow laptops and desktops we check drive health and compatibility first. Data migration is quoted separately.</p></div>
+<div hidden><strong>£35 diagnosis</strong><p>Bring your charger if safe. We test the power supply and start-up sequence. Parts and further work require your approval.</p></div>
+<p>Labour included. Final price depends on parts and model.</p><label class="extra"><input type="checkbox" id="clean"> Add an internal clean · £20</label>
+<output id="estimate"></output><a class="btn" href="#book">Plan this repair</a></div></div></section>
+<section id="visit" class="pair">
+<div><small>Redland · Bristol</small><h2>At the workshop.</h2>
+<p>Monday to Friday, 9 am to 5 pm. Drop off by appointment.</p>
+<ol class="steps">
+<li><b>Diagnosis</b>We reproduce the fault and check the parts most likely to cause it.</li>
+<li><b>Your approval</b>We explain the options, cost and expected collection date before fitting parts.</li>
+<li><b>Final checks</b>We repeat the original test and show you the repair at collection.</li>
+</ol></div>
+<div><details open><summary>What should I bring?</summary>Bring the device, its model number and a suitable charger. Back up your files first if the computer is safe to use.</details>
+<details><summary>How long will it take?</summary>Timing depends on diagnosis and parts availability. Your appointment covers drop-off only.</details>
+<details><summary>Will my files be accessed?</summary>We agree any access required for testing with you first. Never enter passwords in the booking form.</details></div></section>
+<section id="book" class="pair"><div><small>Visit planner</small><h2>Reserve a time.</h2><p>Choose a sample weekday slot for a drop-off preview. No reservation, payment or personal details required.</p></div>
+<form class="panel"><small>Drop-off details</small><p id="summary"></p><label>Repair<select id="issue"></select></label>
+<label>Device model<input required maxlength="70" pattern=".*[A-Za-z0-9].*" placeholder="e.g. ThinkPad T14" autocomplete="off"></label>
+<label>Sample appointment<select required id="time"><option value="">Select a time</option><option>Monday · 10 am</option><option>Wednesday · 2 pm</option><option>Friday · 11 am</option></select></label>
+<button class="btn">Preview booking</button><p role="status"></p></form></section></main>
+<footer><a href="audit.html">Explore the SEO audit</a><a href="baseline.html">Baseline site</a><a href="../../portfolio.html#seo-search-visibility">Back to portfolio</a></footer></body></html>

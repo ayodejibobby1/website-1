@@ -1,0 +1,69 @@
+*{box-sizing:border-box}
+:root{--ink:#102927;--mint:#a3f8cc;--green:#006955;--line:#cedbd5}
+body{margin:0;background:#f6f8f5;color:var(--ink);font:17px/1.55 Arial,sans-serif}
+main,header,footer{width:min(92%,1380px);margin:auto}
+header,footer,nav,.actions,.brand,.btn,.tools{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
+header,footer{padding:23px 0;font-size:15px;font-weight:bold}
+.brand{font:bold 29px Arial;letter-spacing:-1.8px;gap:11px}
+.brand:before{content:'';height:30px;width:34px;transform:skew(-16deg);background:repeating-linear-gradient(90deg,currentColor 0 9px,transparent 9px 12px);clip-path:polygon(0 0,27% 0,27% 25%,100% 25%,100% 100%,0 100%)}
+a{color:inherit;text-underline-offset:5px}
+header a,.btn{text-decoration:none}
+a:hover{text-decoration:underline}
+button,.btn,select,input{font:inherit;color:inherit;cursor:pointer}
+button,.btn{background:transparent;border:0;font-weight:bold}
+.btn{display:inline-flex;justify-content:center;padding:15px 22px;background:var(--ink);color:white;border-radius:10px;font-size:16px;transition:transform .25s,background .25s}
+.btn:after{content:'→';font-size:21px;line-height:1}
+.btn:hover{transform:translateY(-2px);background:var(--green);text-decoration:none}
+header .btn{padding:11px 18px}
+section{padding:64px 3%;border-bottom:1px solid var(--line)}
+.hero,.pair,.stats{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}
+.hero{padding:0;border-radius:26px;overflow:hidden;gap:0;grid-template-columns:49% 51%;background:var(--ink);color:white}
+.hero>div{padding:13% 8%}
+figure{margin:0;height:100%;position:relative}
+img{display:block;width:100%;height:auto}
+figure img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:63% center}
+figcaption{position:absolute;bottom:20px;left:20px;background:#0a211edb;padding:9px 15px;font:13px monospace;border-radius:7px}
+h1,h2,h3,strong{font:bold clamp(48px,5.1vw,80px)/1.01 Arial;letter-spacing:-.067em;margin:26px 0}
+h2,strong{font-size:clamp(36px,4vw,56px)}
+h3{font-size:26px;letter-spacing:-.04em}
+em{font-style:normal;color:var(--mint)}
+small{font:bold 13px/1.6 monospace;text-transform:uppercase;letter-spacing:1px;color:var(--green)}
+.hero small,.dark small{color:var(--mint)}
+small:before{content:'+';margin-right:10px}
+p{max-width:61ch}
+.hero p{color:#d1dfdc;font-size:clamp(17px,1.4vw,21px)}
+.actions{justify-content:flex-start;margin-top:32px}
+.hero .btn,.dark .btn{color:var(--ink);background:var(--mint)}
+.choices button,summary{display:block;width:100%;border-bottom:1px solid var(--line);padding:20px 0;text-align:left;cursor:pointer;font-size:19px;font-weight:bold}
+.choices button:after,summary:after{content:'+';float:right}
+.choices button[aria-pressed=true]:after,details[open] summary:after{content:'−'}
+.choices button:is(:hover,[aria-pressed=true]){color:var(--green);background:#e3f3eb;padding-left:12px}
+.panel,.dark{background:#e3eee8;padding:clamp(22px,3vw,46px);border-radius:22px}
+.dark{color:white;background:var(--ink)}
+label,input,select{display:block;width:100%;font-size:16px}
+input,select{background:white;padding:14px;border-radius:7px;border:1px solid #97aea4;margin:6px 0 18px}
+input{cursor:text}
+details{padding-bottom:12px}
+summary{margin-bottom:10px}
+[hidden]{display:none!important}
+@media(max-width:850px){
+main,header,footer{max-width:660px}
+header,footer,nav{gap:15px;font-size:14px}
+nav{order:3;width:100%}
+.brand{font-size:23px}
+header .btn{font-size:14px;gap:6px;padding:10px}
+.hero,.pair,.stats{grid-template-columns:1fr;gap:22px}
+.hero{gap:0}
+.hero>div{padding:36px 6%}
+figure{aspect-ratio:1.42}
+h1{font-size:clamp(38px,10.6vw,66px)}
+section{padding:38px 2%}
+.actions{gap:18px;font-size:15px}
+small{font-size:11px}
+}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+main,.panel div:not([hidden]){animation:up .4s ease}
+@keyframes up{from{opacity:0;transform:translateY(9px)}}
+}
+@media(max-width:450px){.hero .btn{gap:8px;padding:14px;font-size:14px}.actions{gap:13px}.hero figcaption{font-size:11px;left:10px;padding:8px}}

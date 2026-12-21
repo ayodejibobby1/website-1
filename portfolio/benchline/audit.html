@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<title>Benchline | SEO audit and search intent</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="audit.css">
+<script src="measurements.js" defer></script><script src="audit.js" defer></script></head>
+<body><header><a class="brand" href="index.html">Benchline</a>
+<nav><a href="baseline.html">Baseline</a><a href="index.html">Repair site</a><a href="#intent">Search intent</a></nav>
+<a class="btn" href="audit.pdf" download>Audit PDF</a></header>
+<aside><b>SEO / LAB</b><a href="#overview">01 &nbsp; Overview</a><a href="#compare">02 &nbsp; Site comparison</a><a href="#technical">03 &nbsp; Findings</a><a href="#intent">04 &nbsp; Search journey</a><a href="#local">05 &nbsp; Local visibility</a></aside>
+<main id="overview">
+<section class="dark">
+<small>AyodejiBobby / Search visibility</small>
+<h1>Technical audit</h1>
+<p>Benchline &nbsp; / &nbsp; Bristol repair workshop &nbsp; / &nbsp; Baseline vs improved</p>
+<div class="stats">
+<div><div class="tools"><h3>Hero image size</h3><div class="switch"><button aria-pressed="true" data-size="390">Mobile</button><button aria-pressed="false" data-size="1440">Desktop</button></div></div>
+<div id="chart" aria-live="polite"></div></div>
+<div><small>Page structure</small><div id="structure"></div></div>
+</div>
+<p class="method">Local Chromium snapshot · 390 and 1440 CSS pixels · 1× display. Selected hero files on disk only. Both examples exclude indexing. No ranking or speed score.</p></section>
+<section id="compare"><div class="tools"><h2>Site comparison</h2><div class="switch"><button data-view="1440" aria-pressed="true">Desktop</button><button data-view="390" aria-pressed="false">Mobile</button></div></div>
+<p>Drag the divider to compare the same viewport on each site.</p>
+<div class="wipe"><img src="after1440.webp" alt="Improved repair page with service, location and price guide"><img src="before1440.webp" alt="Baseline welcome page"><i></i><input type="range" min="0" max="100" value="40" aria-label="Baseline percentage"></div>
+<div class="tools"><a href="baseline.html">Before · Open baseline</a><a href="index.html">After · Open repair site</a></div></section>
+<section id="technical"><div class="tools"><h2>Technical findings</h2><div class="switch"><button data-mode="0" aria-pressed="false">Before</button><button data-mode="1" aria-pressed="true">After</button></div></div>
+<div id="findings"></div></section>
+<section id="intent"><small>Keyword research exercise</small><h2>From symptom to service</h2>
+<p>Start with a device and symptom. Add a place or a price question to test what the customer needs next. These sample queries have no measured volume.</p>
+<div class="route" aria-live="polite"><div><small>01 · Query</small><b></b></div><div><small>02 · Intent</small><b></b></div><div><small>03 · Destination</small><b></b></div></div>
+<div class="pair"><div><label>Choose a search<select id="query">
+<option>laptop screen repair Bristol price</option><option>why does my laptop die unplugged</option><option>slow desktop SSD upgrade Bristol</option><option>PC won’t start near Redland</option></select></label>
+<div id="reason" aria-live="polite"></div></div>
+<div class="preview"><small>Illustrative search preview</small><p id="term"></p>
+<div>Benchline · benchline.example</div><a id="result" href="index.html"></a><p id="snippet"></p>
+<span>Sample copy only. No live results or positions.</span></div></div>
+<details><summary>How to validate these terms</summary>For a real workshop, group anonymised enquiry wording by fault. Compare each group with Search Console queries and landing pages, then inspect local results for the dominant format. Test one title change at a time and review clicks alongside qualified bookings over comparable periods.</details>
+</section>
+<section id="local" class="pair"><div><small>Local visibility</small><h2>Make the visit clear.</h2>
+<p>Redland, Bristol, weekday hours and appointment terms appear together on the repair page. A customer can check the visit before choosing a slot.</p>
+<p>For a live shop, verify eligibility and the public address before creating a Business Profile. Keep opening hours, service area and contact details consistent across listings. Request honest reviews after collection.</p>
+<a href="index.html#visit">Inspect workshop information →</a></div>
+<div class="panel"><small>Search and AI discovery</small><h3>Connect the facts</h3>
+<p>LocalBusiness JSON-LD ties the name, area and hours to one business. Clear headings and visible prices give search engines and AI systems context for a specific repair.</p>
+<details><summary>Inspect structured fields</summary><pre>{
+  "@type": "LocalBusiness",
+  "name": "Benchline",
+  "areaServed": "Bristol",
+  "openingHours": "Mo-Fr 09:00-17:00"
+}</pre></details>
+<p>Markup cannot guarantee a citation or rich result. A real launch would require verified details and eligibility checks. This example remains noindex.</p></div></section>
+<section class="tools"><h2>Take the audit with you.</h2><a class="btn" href="audit.pdf" download>Download report</a></section></main>
+<footer><a href="../../portfolio.html#seo-search-visibility">Back to portfolio</a><a href="../../seo-search-visibility.html">AyodejiBobby SEO services</a></footer></body></html>
