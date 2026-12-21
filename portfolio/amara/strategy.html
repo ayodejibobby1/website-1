@@ -5,7 +5,8 @@
 <meta name="description" content="How an independent executive presence connects profiles, search and editorial credibility.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; base-uri 'none'">
 <title>Digital presence strategy | Amara Velani</title>
-<link rel="stylesheet" href="site.css"><script src="site.js" defer></script></head>
+<link rel="stylesheet" href="site.css"><script src="site.js" defer></script><link rel="stylesheet" href="strategy.css">
+<script defer src="strategy.js"></script></head>
 <body><header><a class="mark" href="index.html"><span aria-hidden="true">AV</span> Amara Velani</a>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav"><a href="index.html">Home</a>
@@ -16,21 +17,43 @@
 <a href="contact.html" class="button">Enquire</a>
 </nav></header>
 <main>
-<section><span class="tag">AyodejiBobby / Digital presence strategy</span>
-<h1>One professional identity,<br><em>wherever people look.</em></h1>
-<p class="lead">A board chair may hear a name at an event, search for it on the way home and forward a profile to a colleague. Each step should answer the same question about where this person can help.</p>
-<div class="actions"><button aria-controls="before" aria-pressed="false">Before</button><button aria-controls="after" aria-pressed="true">After</button></div>
-<p>Illustrative previews only. No actual Google rankings or Knowledge Panel results are shown.</p>
-<div id="before" hidden class="split panel"><div><small>Social profile</small><h2>A. Velani</h2><p>Leader | Consultant | Business enthusiast</p><small>Event listing</small><p>Amara V. · Management professional</p></div>
-<div><small>Search preview</small><h3>A. Velani — Directory</h3><p>Experienced professional interested in change.</p><h3>Amara V. — Speaker</h3><p>No biography available.</p><p>Different names and missing links leave a visitor guessing whether these profiles belong together.</p></div></div>
-<div id="after" class="split panel"><div class="profile"><img src="banner.png" alt="LinkedIn banner for Amara Velani"><img src="portrait.jpg" alt="Profile headshot">
-<h3>Amara Velani</h3><p>Executive adviser &amp; speaker · Growth strategy and founder succession</p><a href="biography.html">Read biography</a></div>
-<div><small>Search preview · velani.example</small><h3><a href="index.html">Amara Velani — Executive adviser &amp; speaker</a></h3><p>Independent advisory for boards and founders facing growth decisions and leadership transitions.</p>
-<small>Event profile</small><h3>Amara Velani</h3><p>Executive adviser &amp; speaker · When a founder steps back</p><a href="speaking.html">View session outline</a></div></div></section>
-<article><h2>Build around an independent website</h2><p>Make the biography the reference for every event organiser. Keep the short introduction, long biography, headshot and speaker topics together. Update the website first when the role changes, then refresh the profiles that link back to it.</p>
-<h2>Make expertise discoverable</h2><p>Give each service and essay a descriptive title, one clear heading and a readable address. Link from a profile to the relevant page. Someone seeking a succession speaker can then move directly from a session outline to the enquiry form.</p>
-<h2>Let readers assess judgement</h2><p>A job title alone says little about how someone thinks. Pair the succession workshop with <a href="handover.html">a specific founder dilemma</a>. The reader can assess the advice before deciding whether to make contact.</p>
-<h2>Maintain the record</h2><p>Check links, photographs and role descriptions quarterly. For a live practice, review relevant search queries and qualified invitations with consent. This example excludes its pages from indexing and collects no visitor data through its forms.</p></article></main>
+<section class="compare">
+<span class="tag">Digital presence strategy</span>
+<h1>One name. <em>One clear identity.</em></h1>
+<div class="tools"><p>Follow a board chair’s first impressions, from a profile to a search for Amara.</p>
+<div class="switch" role="group" aria-label="Compare professional identities">
+<button aria-controls="before" aria-pressed="false">Before</button>
+<button aria-controls="after" aria-pressed="true">After</button></div></div>
+<div class="cards" id="before" hidden="hidden">
+<div class="card social"><div class="cover"></div><div class="avatar">AV</div>
+<h3>A. Velani</h3>Leader | Consultant | Business enthusiast<p>Management · General consulting</p>No website listed</div>
+<div class="card search"><div class="query">Amara Velani</div>
+<div class="source"><b>D</b>directory.example</div>
+<h3>A. Velani | Business directory</h3><p>Experienced professional interested in change.</p>Amara V. · Speaker listing unavailable</div></div><div class="cards" id="after">
+<div class="card social"><div class="cover"><img src="banner.png" alt="Amara Velani executive banner"></div><div class="avatar"><img src="square.jpg" alt="Amara Velani"></div>
+<h3>Amara Velani</h3>Executive adviser &amp; speaker<p>Growth strategy · Founder succession</p><a href="biography.html">View biography →</a></div>
+<div class="card search"><div class="query">Amara Velani</div>
+<div class="source"><b>AV</b>velani.example</div>
+<h3>Amara Velani | Strategy adviser &amp; speaker</h3><p>Advisory for boards and founders facing growth decisions and leadership transitions.</p><a href="advisory.html">Advisory</a> · <a href="speaking.html">Speaking</a> · <a href="writing.html">Essays</a></div></div>
+<p class="caption">Illustrative profile and search previews. No actual Google rankings or Knowledge Panel results are shown.</p>
+</section>
+<section class="network">
+<div><span class="tag">The connections</span><h2>How people <em>find you</em></h2>
+<div aria-live="polite" id="explain">
+<div id="web"><h3>Professional website</h3><p>Keep one current biography on your own site. Link to it from profiles and event materials so organisers can check the details.</p><a href="biography.html">Read Amara’s biography</a></div>
+<div id="social" hidden><h3>Social profiles</h3><p>Repeat the same name, portrait and area of expertise. Send visitors straight to the service they came to explore.</p><a href="advisory.html">Explore advisory services</a></div>
+<div id="find" hidden><h3>Search visibility</h3><p>Use specific page titles and link each service to relevant writing. A founder searching for succession guidance can see how you approach a handover.</p><a href="handover.html">Read the succession essay</a></div>
+<div id="presskit" hidden><h3>Media kit</h3><p>Give event organisers the same portrait and introduction used online. Ask them to link the programme back to your speaker page.</p><a href="speaking.html#press">Browse press materials</a></div>
+</div></div>
+<div class="map" role="group" aria-label="Select a connection to explore">
+<button aria-controls="web" aria-current="true">Website</button>
+<button aria-controls="social">Social profiles</button>
+<button aria-controls="find">Search</button>
+<button aria-controls="presskit">Media kit</button>
+</div></section>
+<section class="invite"><div><span class="tag">AyodejiBobby Digital Solutions</span><h2>Build your professional presence</h2></div>
+<a class="button" href="../../contact.html?interest=Digital%20Presence%20and%20Personal%20Branding#contact">Request a quote</a></section>
+</main>
 <footer><a href="../../portfolio.html#digital-presence">AyodejiBobby · Portfolio example</a>
 <a href="strategy.html">Digital Presence Strategy</a>
 <a href="speaking.html#press">Media kit</a></footer></body></html>
