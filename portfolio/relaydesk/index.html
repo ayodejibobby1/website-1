@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta name="robots" content="noindex,nofollow" /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'"
+  />
+  <link rel="icon" href="data:," /><title>
+    RelayDesk — CRM &amp; Workflow Automation</title
+  ><link rel="stylesheet" href="style.css" />
+  <script defer src="engine.js"></script>
+  <script defer src="ui.js"></script>
+  <header>
+    <a class="brand" href="#overview"
+      ><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" fill="#046457" rx="10" />
+        <path
+          fill="none"
+          stroke="#c1ff96"
+          stroke-width="4"
+          d="M7 21V11H19L25 17M25 11V21H13L7 15"
+        /></svg
+      >RelayDesk</a
+    >
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav"></nav>
+    <button id="settings">Workspace</button>
+  </header>
+  <main tabindex="-1"></main>
+  <footer>
+    <a href="../../portfolio.html#business-automation"
+      >← AyodejiBobby Digital Solutions</a
+    ><span>Local demo · Sample data only · Messages simulated</span>
+  </footer>
+  <dialog aria-labelledby="heading">
+    <form>
+      <h2 id="heading"></h2>
+      <div id="fields"></div>
+      <p role="alert"></p>
+      <div class="row">
+        <button type="button" id="cancel">Cancel</button
+        ><button class="primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status"></div>
+</html>
