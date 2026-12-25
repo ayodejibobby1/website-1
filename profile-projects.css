@@ -1,0 +1,34 @@
+/* Scoped to the company profile and project presentations */
+.feature{background:radial-gradient(ellipse at 85% 25%,#102e70,transparent 59%),var(--bg);padding:2.5rem 0 5rem}
+.feature .crumb{margin-bottom:3rem}
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.feature h1{font-size:clamp(2.6rem,6.1vw,5.65rem);letter-spacing:-.055em;margin:.65rem 0 1rem;overflow-wrap:anywhere}
+.feature .lead{color:#d3def7;max-width:46ch}
+.feature .btn,.reading .btn{margin-top:1.7rem}
+.feature .portrait{position:relative;max-width:344px;width:94%;margin:auto;isolation:isolate}
+.feature .portrait:before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid #ffc107a3;border-radius:3px 62px 3px 3px;z-index:-1}
+.feature .portrait img{width:100%;height:auto;border-radius:3px 62px 3px 3px}
+.feature .eyebrow,.reading .eyebrow{color:var(--amber);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.reading{background:var(--deep);padding:1rem 0}
+.chapter{display:grid;grid-template-columns:1fr 1.75fr;gap:3rem;padding:3.6rem 0;border-bottom:1px solid var(--line)}
+.chapter:last-child{border:none}
+.chapter h2{font-size:clamp(1.5rem,3vw,2.15rem);max-width:18ch;margin:.6rem 0 0}
+.chapter p+p{margin-top:1rem}
+.chapter a:not(.btn),.feature .lead a{color:#ffcd37;text-underline-offset:.25em}
+.chapter p{max-width:65ch}
+.feature .project-shot{min-width:0;position:relative;padding:2% 8% 4% 0}
+.project-shot img{width:100%;height:auto;border-radius:10px;box-shadow:0 24px 50px #0005}
+.project-shot .phone{position:absolute;width:21%;bottom:0;right:0;border:3px solid #081329}
+.project-shot a:focus-visible img{outline:3px solid var(--amber)}
+.showcase .split{grid-template-columns:1fr 1.18fr}
+.showcase h1{font-size:clamp(2.2rem,5vw,4.6rem)}
+.film-pair{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.5rem}
+.film-pair video{max-width:100%;max-height:24rem;background:#030919}
+@media(max-width:800px){
+.split,.showcase .split,.chapter{grid-template-columns:1fr}
+.chapter{gap:1.25rem;padding:2rem 0}
+.feature{padding:1.8rem 0 3.5rem}
+.feature .crumb{margin-bottom:1.75rem}
+.feature .portrait{max-width:290px}
+.feature .lead{font-size:1.03rem}
+}
